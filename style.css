@@ -1,15 +1,22 @@
-:root{                     
+root{                     
 --cor-primaria: #183C63;
---cor-secundaria: #378d2;
+--cor-secundaria: #3782d2;
 --cor-fundo: #ffffff;
 --cor-texto: #151428;
 --cor-contraste: #f3eef7;
 --cor-botao: #f9f9f9
 
+--fonte-texto: 'Segoe UI', sans-serif;
+
 }
 
---fonte-texto: ´Segoe UI´, sans-serif;
-    header {
+*{
+    transition: background-color 0.8s ease;
+}
+
+  .tema-escuro {
+
+   --cor-primaria:#
             background-color: #8dacce;
             color: #FFFFFF;
             text-align: center;
