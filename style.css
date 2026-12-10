@@ -11,7 +11,7 @@
     transition: background-color 0.8s ease;
   }
   .tema-escuro p {
-    --cor-primaria:#
+    --cor-primaria: #A6CEFE
     --cor-secundaria: #98caff;
     --cor-fundo: #0f172a;
     --cor-texto: #ffffff;
@@ -52,7 +52,7 @@
         color:var(--cor-contraste);
         text-align: center;
         margin: 0 auto;
-        padding:16px;
+      padding:16px;
      }
      main {
         background-color: var(--cor-fundo);
@@ -68,7 +68,7 @@
             margin: 16px;
             gap:16px;
             padding: 16px;
-            flex:1 1 25%
+            flex:1 1 25%;
             flex-direction:column;
             align-items:center;
             text-align:center;
@@ -90,6 +90,6 @@
         font-size: 32px;
         padding: 12px;
         background-color: var(--cor-primaria);
-        border-radius:50%;
+           border-radius:50%;
     }
         
