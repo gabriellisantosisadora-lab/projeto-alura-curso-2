@@ -4,14 +4,14 @@
 --cor-fundo: #ffffff;
 --cor-texto: #151428;
 --cor-contraste: #f3eef7;
---cor-botao: #f9f9f9
+--cor-botao: #f9f9f9;
 --fonte-texto: 'Segoe UI', sans-serif;
 }
 *{
     transition: background-color 0.8s ease;
   }
   .tema-escuro p {
-    --cor-primaria: #A6CEFE
+    --cor-primaria: #A6CEFE;
     --cor-secundaria: #98caff;
     --cor-fundo: #0f172a;
     --cor-texto: #ffffff;
